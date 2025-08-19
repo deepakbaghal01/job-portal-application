@@ -1,0 +1,20 @@
+[
+  {
+    "id": "e223a928-a982-4357-b2dd-9380c91dce38",
+    "jobId": "seed-1",
+    "name": "amir",
+    "email": "adf@gmail.com",
+    "resumeLink": "spokso",
+    "coverLetter": "sfdoskfose",
+    "createdAt": "2025-08-19T09:50:06.085Z"
+  },
+  {
+    "id": "ebbb8672-a99a-418c-bb20-d68b07b5d7ae",
+    "jobId": "seed-1",
+    "name": "dfasdcc",
+    "email": "dsgf@gamil.com",
+    "resumeLink": "dg",
+    "coverLetter": "fd",
+    "createdAt": "2025-08-19T09:51:12.603Z"
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "id": "seed-1",
+    "title": "Junior Full Stack Developer",
+    "company": "Example Inc",
+    "location": "Hybrid - New Delhi",
+    "description": "Assist in building web apps with React and Node.js.",
+    "createdAt": "2024-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "19edb004-0d88-4423-bbd9-810974bb6149",
+    "title": "dgf",
+    "company": "fdgh",
+    "location": "fy",
+    "description": "fh",
+    "createdAt": "2025-08-19T09:50:31.936Z"
+  }
+]
